@@ -29,6 +29,8 @@
 
 <br/>
 
+<a href="https://resolveai-agentic-customer-support-by-saad.streamlit.app/">🚀 Open Live Demo</a>
+&nbsp; • &nbsp;
 <a href="https://github.com/saadimughal007/Resolveai-agentic-customer-support">View Repository</a>
 &nbsp; • &nbsp;
 <a href="#-features">Explore Features</a>
@@ -46,6 +48,10 @@ ResolveAI is an agentic customer-support application built with **LangGraph, Lan
 ResolveAI analyzes a customer message, classifies intent and urgency, routes the case to an appropriate specialist, creates a resolution plan, drafts response options, and reviews their quality before presenting them for human approval.
 
 > **Demo safety:** ResolveAI does not connect to live customer accounts, orders, billing, CRM, or messaging systems. It does not send external messages, issue refunds, or make account changes. Approval decisions are recorded locally.
+
+## 🚀 Live Demo
+
+Want to try ResolveAI instead of just reading about it? **[Open the interactive Streamlit app](https://resolveai-agentic-customer-support-by-saad.streamlit.app/)** and explore the customer-support workflow in your browser.
 
 ## ✨ Features
 
