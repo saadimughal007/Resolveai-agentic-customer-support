@@ -1,0 +1,33 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.db
+*.sqlite
+*.sqlite3
+.streamlit/secrets.toml
+
+# Duplicate Phase 5 folder
+ResolveAI_Phase5/
+
+# Backup folders
+encoding_backup_*/
+
+encoding_backup_safe_*/
+
+# Temporary repair scripts
+fix_sqlite_connections.py
+fix_ui_encoding.py
+repair_encoding.py
+
+# Logs
+logs/
+
+# Old database backup
+src/database.py.before_sqlite_fix
+
+# Duplicate code dump
+ResolveAI_Phase5_Project_Code.txt
